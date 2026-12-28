@@ -13,7 +13,7 @@ For each main project I say what it does, what I did and where it falls short. T
 | [LungPair](#lungpair) | AgentVerse, Nov 2026 | Submitted | Team | [Repository](https://github.com/yonghwa11701-hash/lungpair-agentverse-2026) · [3D demo](https://yonghwa11701-hash.github.io/lungpair-3d-visual/) |
 | [Raise](#raise) | Lovable Buildathon, Oct 2026 | Finalist | Team | Private |
 | [Horus](#horus) | Accel AI Hackathon, Oct 2026 | Prototype | 5 people | Private |
-| [XRlabs](#xrlabs) | Real-Time Vision Challenge, Oct 2026 | Finalist | Team | Not published · [Organisers' post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7521928490896650241/) |
+| [XRlabs](#xrlabs) | Real-Time Vision Challenge, Oct 2026 | Finalist | Solo | Not published · [Organisers' post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7521928490896650241/) |
 
 ## FollowUp
 
@@ -73,7 +73,7 @@ The team project is RaiseLondon, originally hosted by minthantkyaw28.
 
 **The task:** build a model that tells surgical instruments apart in live video. Finalists were tested on real surgical video and presented to the judges.
 
-**What I did:** worked on the computer vision project with a team, and pitched it with a focus on its clinical relevance.
+**What I did:** competed alone: built the computer vision project and pitched it with a focus on its clinical relevance.
 
 **Limits:** no challenge data, code, model weights or scores are published here.
 
