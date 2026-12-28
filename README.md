@@ -10,7 +10,7 @@ I'm a medical student who builds health and data tools, and tests whether they w
 | [Knock-on](#knock-on) | Orchestra Hackathon, Dec 2026 | Finalist | 3 people | [Repository](https://github.com/yonghwa11701-hash/knockon) |
 | [LungPair](#lungpair) | AgentVerse, Nov 2026 | Submitted | Team | [Repository](https://github.com/yonghwa11701-hash/lungpair-agentverse-2026) · [3D demo](https://yonghwa11701-hash.github.io/lungpair-3d-visual/) |
 | [Raise](#raise) | Lovable Buildathon, Oct 2026 | Finalist | Team | Private |
-| [Horus](#horus) | Accel AI Hackathon, Oct 2026 | Submitted | 5 people | Private |
+| [Horus](#horus) | Accel AI Hackathon, Oct 2026 | Prototype | 5 people | Private |
 | [XR Labs](#xr-labs) | Computer Vision Hackathon, Oct 2026 | Top pitcher | Team | Not published |
 
 ## FollowUp
@@ -41,7 +41,7 @@ I'm a medical student who builds health and data tools, and tests whether they w
 
 **What it does:** ranks which pairs to test next, says how strong the evidence is, and declines to rank pairs when there is too little data. A scientist signs off the final list.
 
-**What I did:** worked on the agent evaluation, recorded-run replay, documentation and pitch. Teammates built other parts, including the 3D viewer.
+**What I did:** built the AI agent pipeline, its evidence checks and the recorded-run replay, and worked on the documentation and pitch. Teammates built the ranking pipeline, simulator and 3D viewer.
 
 **Limits:** a preclinical research tool based on cell-line data. It is not treatment advice.
 
