@@ -1,6 +1,8 @@
 # Yong Hwa Hong: Hackathon Portfolio
 
-I'm a medical student who builds health and data tools, and tests whether they work before I pitch them. For each project below I say what it does, what I did and where its limits are. Team projects are marked as such; I don't claim sole authorship of them.
+I'm a medical student who builds AI tools for work where a confident mistake is costly. Most of the projects below share one idea: the AI shows its evidence, something else checks it, and a person decides.
+
+For each main project I say what it does, what I did and where it falls short. Team projects are marked, and I don't claim sole authorship of them.
 
 ## At a glance
 
@@ -18,13 +20,15 @@ I'm a medical student who builds health and data tools, and tests whether they w
 
 **What it does:** reads each email thread, works out where the conversation stands, shows the message that supports that, and drafts the next follow-up. A person approves or skips every draft, and the tool sends nothing itself.
 
-**What I did:** designed and built it alone.
+**Result:** on the organisers' invented mailbox of 250 threads, it listed 160 actions due that day, 96 of them already overdue.
 
-**Limits:** tested on the organisers' invented mailbox, not real email. The draft checker looks for unfamiliar names and numbers, and can miss other mistakes.
+**What I did:** designed and built it alone. After the event I fixed a fault I had found in testing: the draft checker let £5.75m become $5.75m, and accepted a false claim that a covenant had been signed. It now flags both.
+
+**Limits:** not tested on real email. The checker compares words, not meaning, so a person still has to read each draft.
 
 ## Knock-on
 
-**Problem:** when a chemical plant has an incident, the obvious check (which lots failed a lab test) misses most of what was affected.
+**Problem:** when a chemical plant has an incident, the obvious check (which lots failed a lab test) can miss much of what was affected.
 
 **What it does:** one AI agent traces the incident through a graph of plant records, a second checks its evidence, and a person approves the result.
 
