@@ -8,7 +8,7 @@ For each main project I say what it does, what I did and where it falls short. T
 
 | Project | Event | Result | Team | Code |
 |---|---|---|---|---|
-| [FollowUp](#followup) | Algosoup FDE Hackathon, Dec 2026 | Top-3 prize | Solo | [Repository](https://github.com/yonghwa11701-hash/followup-agent) |
+| [FollowUp](#followup) | Algosoup FDE Hackathon, Dec 2026 | 3rd place | Solo | [Repository](https://github.com/yonghwa11701-hash/followup-agent) |
 | [Knock-on](#knock-on) | Orchestra Hackathon, Dec 2026 | Finalist | 3 people | [Repository](https://github.com/yonghwa11701-hash/knockon) |
 | [LungPair](#lungpair) | AgentVerse, Nov 2026 | Submitted | Team | [Repository](https://github.com/yonghwa11701-hash/lungpair-agentverse-2026) · [3D demo](https://yonghwa11701-hash.github.io/lungpair-3d-visual/) |
 | [Raise](#raise) | Lovable Buildathon, Oct 2026 | Finalist | Team | Private |
