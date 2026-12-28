@@ -11,7 +11,6 @@ I'm a medical student who builds health and data tools, and tests whether they w
 | [LungPair](#lungpair) | AgentVerse, Nov 2026 | Submitted | Team | [Repository](https://github.com/yonghwa11701-hash/lungpair-agentverse-2026) · [3D demo](https://yonghwa11701-hash.github.io/lungpair-3d-visual/) |
 | [Raise](#raise) | Lovable Buildathon, Oct 2026 | Finalist | Team | Private |
 | [Horus](#horus) | Accel AI Hackathon, Oct 2026 | Prototype | 5 people | Private |
-| [XR Labs](#xr-labs) | Computer Vision Hackathon, Oct 2026 | Top pitcher | Team | Not published |
 
 ## FollowUp
 
@@ -63,10 +62,6 @@ The team project is RaiseLondon, originally hosted by minthantkyaw28.
 
 **Limits:** a hackathon prototype, not a clinically validated medical product.
 
-## XR Labs
-
-I worked on a surgical computer vision project with a team, and pitched it with a focus on its clinical relevance. No challenge data, code, model weights, results or confidential details are published here.
-
 ## Related solo projects
 
 | Project | What it shows |
@@ -74,7 +69,6 @@ I worked on a surgical computer vision project with a team, and pitched it with 
 | [retinal-oct-finetune](https://github.com/yonghwa11701-hash/retinal-oct-finetune) | Classifying public retinal OCT scans, with the analysis plan fixed before training |
 | [retinal-fundus-projects](https://github.com/yonghwa11701-hash/retinal-fundus-projects) | Diabetic retinopathy grading and vessel segmentation on public photographs |
 | [bio-analytics-portfolio](https://github.com/yonghwa11701-hash/bio-analytics-portfolio) | Lab statistics, RNA-seq, sequence and microscopy analysis on published and synthetic data |
-| [spoof-detector](https://github.com/yonghwa11701-hash/spoof-detector) | Scoring simulated market orders for likely spoofing |
 
 ## Licence
 
