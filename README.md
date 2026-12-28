@@ -13,6 +13,7 @@ For each main project I say what it does, what I did and where it falls short. T
 | [LungPair](#lungpair) | AgentVerse, Nov 2026 | Submitted | Team | [Repository](https://github.com/yonghwa11701-hash/lungpair-agentverse-2026) · [3D demo](https://yonghwa11701-hash.github.io/lungpair-3d-visual/) |
 | [Raise](#raise) | Lovable Buildathon, Oct 2026 | Finalist | Team | Private |
 | [Horus](#horus) | Accel AI Hackathon, Oct 2026 | Prototype | 5 people | Private |
+| [XRlabs](#xrlabs) | Real-Time Vision Challenge, Oct 2026 | Finalist | Team | Not published · [Organisers' post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7521928490896650241/) |
 
 ## FollowUp
 
@@ -65,6 +66,18 @@ The team project is RaiseLondon, originally hosted by minthantkyaw28.
 **What I did:** contributed to the agent workflow and interface. I wrote synthetic consultations and clinical test cases, including unclear medication doses and unsupported medical advice, and helped set the acceptance criteria.
 
 **Limits:** a hackathon prototype, not a clinically validated medical product.
+
+## XRlabs
+
+**Result:** finalist, one of seven chosen from 28 participants at the XRlabs Real-Time Vision Challenge, held at the London Institute for Healthcare Engineering on 24 October 2026. The organisers list the finalists in [their LinkedIn post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7521928490896650241/).
+
+**The task:** build a model that tells surgical instruments apart in live video. Finalists were tested on real surgical video and presented to the judges.
+
+**What I did:** worked on the computer vision project with a team, and pitched it with a focus on its clinical relevance.
+
+**Limits:** no challenge data, code, model weights or scores are published here.
+
+[<img src="images/xrlabs-finalists-post.png" alt="LinkedIn post by Oxbridge AI Challenge and Oxbridge AI X about the Real-Time Vision Challenge, naming Yong Hwa Hong among the finalists" width="480">](https://www.linkedin.com/feed/update/urn:li:ugcPost:7521928490896650241/)
 
 ## Related solo projects
 
