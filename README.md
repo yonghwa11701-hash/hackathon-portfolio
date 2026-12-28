@@ -1,43 +1,80 @@
-# Yong Hwa Hong — Hackathon Portfolio
+# Yong Hwa Hong: Hackathon Portfolio
 
-I build prototypes that connect clinical problems, AI evaluation and practical user needs. This portfolio describes my contributions to team projects; it does not claim sole authorship.
+I'm a medical student who builds health and data tools, and tests whether they work before I pitch them. For each project below I say what it does, what I did and where its limits are. Team projects are marked as such; I don't claim sole authorship of them.
 
-## Horus — Accel AI Hackathon
+## At a glance
 
-An AI consultation-assistant prototype that uses consultation transcripts to suggest questions patients can ask and generate plain-language summaries. Producer agents are paired with evaluator agents and a revision loop.
+| Project | Event | Result | Team | Code |
+|---|---|---|---|---|
+| [FollowUp](#followup) | Algosoup FDE Hackathon, Dec 2026 | Top-3 prize | Solo | [Repository](https://github.com/yonghwa11701-hash/followup-agent) |
+| [Knock-on](#knock-on) | Orchestra Hackathon, Dec 2026 | Finalist | 3 people | [Repository](https://github.com/yonghwa11701-hash/knockon) |
+| [LungPair](#lungpair) | AgentVerse, Nov 2026 | Submitted | Team | [Repository](https://github.com/yonghwa11701-hash/lungpair-agentverse-2026) · [3D demo](https://yonghwa11701-hash.github.io/lungpair-3d-visual/) |
+| [Raise](#raise) | Lovable Buildathon, Oct 2026 | Finalist | Team | Private |
+| [Horus](#horus) | Accel AI Hackathon, Oct 2026 | Submitted | 5 people | Private |
+| [XR Labs](#xr-labs) | Computer Vision Hackathon, Oct 2026 | Top pitcher | Team | Not published |
 
-**My contributions**
-- Contributed to the AI agent workflow and user interface.
-- Developed synthetic consultation scenarios and clinical test cases, including ambiguous medication doses and unsupported medical advice.
-- Helped define acceptance criteria and explain the clinical use case in the pitch.
+## FollowUp
 
-Built with a five-person team. This is a hackathon prototype, not a clinically validated medical product.
+**Problem:** a deal team sends a lot of outreach, and replies get lost because nobody remembers whose turn it is.
 
-The code is in a private repository.
+**What it does:** reads each email thread, works out where the conversation stands, shows the message that supports that, and drafts the next follow-up. A person approves or skips every draft, and the tool sends nothing itself.
 
-## XR Labs — Computer Vision Hackathon
+**What I did:** designed and built it alone.
 
-I participated in a surgical computer vision project and was a top pitcher at the event.
+**Limits:** tested on the organisers' invented mailbox, not real email. The draft checker looks for unfamiliar names and numbers, and can miss other mistakes.
 
-**My contributions**
-- Worked on the computer vision project with the team.
-- Pitched the project and explained its clinical relevance.
+## Knock-on
 
-The XR Labs repositories were deleted after event. No challenge data, code, model weights, evaluation results or confidential technical details are published here.
+**Problem:** when a chemical plant has an incident, the obvious check (which lots failed a lab test) misses most of what was affected.
 
-## Raise — Lovable Buildathon
+**What it does:** one AI agent traces the incident through a graph of plant records, a second checks its evidence, and a person approves the result.
 
-A team-built prototype that maps London investors and matches them to a founder's pitch, explaining fit by sector, funding stage and cheque size.
+**Result:** in a planted contamination incident, the obvious check found 20 of the 116 affected lots. The agent found all 116 in each of its 10 completed repeat runs, without being given the answer.
 
-**My contributions**
-- Helped build the prototype with the team.
-- Contributed to the product presentation, pitch materials and demo preparation.
+**What I did:** led the interface, pitch and submission. My teammates led the agents, evaluation and hosting.
 
-The team project is RaiseLondon, originally hosted by minthantkyaw28. This portfolio credits the shared project and does not claim that I independently built every feature. My copy of the project code, pitch deck and scripts is in a private repository.
+**Limits:** the company and its records are fictional, and the 10 repeat runs cover one incident. In another incident the agent also flagged lots outside the answer key; the repository explains this.
 
-## What I bring to a team
+## LungPair
 
-Clinical problem framing, synthetic test design, evidence checking, AI-assisted prototyping and clear pitching.
+**Problem:** there are thousands of possible cancer drug pairs, and labs can only test a few. In the public NCI-ALMANAC lung data, 172 of 5,228 pairs (3.3%) counted as hits.
+
+**What it does:** ranks which pairs to test next, says how strong the evidence is, and declines to rank pairs when there is too little data. A scientist signs off the final list.
+
+**What I did:** worked on the agent evaluation, recorded-run replay, documentation and pitch. Teammates built other parts, including the 3D viewer.
+
+**Limits:** a preclinical research tool based on cell-line data. It is not treatment advice.
+
+I later built a solo version of the agent workflow, [auditable-health-agents](https://github.com/yonghwa11701-hash/auditable-health-agents), with citation checks, human approval and a full run log. It has a [live demo](https://auditable-health-agents-1083517438974.europe-west2.run.app).
+
+## Raise
+
+**What it does:** maps London investors and matches them to a founder's pitch, explaining the fit by sector, funding stage and cheque size.
+
+**What I did:** helped build the prototype, and contributed to the product presentation, pitch materials and demo.
+
+The team project is RaiseLondon, originally hosted by minthantkyaw28.
+
+## Horus
+
+**What it does:** uses consultation transcripts to suggest questions a patient could ask, and writes a plain-language summary. Each AI agent that writes is paired with one that checks its work.
+
+**What I did:** contributed to the agent workflow and interface. I wrote synthetic consultations and clinical test cases, including unclear medication doses and unsupported medical advice, and helped set the acceptance criteria.
+
+**Limits:** a hackathon prototype, not a clinically validated medical product.
+
+## XR Labs
+
+I worked on a surgical computer vision project with a team, and pitched it with a focus on its clinical relevance. No challenge data, code, model weights, results or confidential details are published here.
+
+## Related solo projects
+
+| Project | What it shows |
+|---|---|
+| [retinal-oct-finetune](https://github.com/yonghwa11701-hash/retinal-oct-finetune) | Classifying public retinal OCT scans, with the analysis plan fixed before training |
+| [retinal-fundus-projects](https://github.com/yonghwa11701-hash/retinal-fundus-projects) | Diabetic retinopathy grading and vessel segmentation on public photographs |
+| [bio-analytics-portfolio](https://github.com/yonghwa11701-hash/bio-analytics-portfolio) | Lab statistics, RNA-seq, sequence and microscopy analysis on published and synthetic data |
+| [spoof-detector](https://github.com/yonghwa11701-hash/spoof-detector) | Scoring simulated market orders for likely spoofing |
 
 ## Licence
 
