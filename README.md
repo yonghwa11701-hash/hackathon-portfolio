@@ -40,3 +40,7 @@ The team project is RaiseLondon, originally hosted by minthantkyaw28. This portf
 ## What I bring to a team
 
 Clinical problem framing, synthetic test design, evidence checking, AI-assisted prototyping and clear pitching.
+
+## Licence
+
+The contents of this repository are released under the [MIT License](LICENSE). The team projects it links to have their own terms.
